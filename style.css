@@ -68,7 +68,6 @@ nav p {
     font-size: 18px;
 }
 
-/* Portfolio Section */
 .main {
     padding: 50px 60px;
     text-align: center;
@@ -108,7 +107,6 @@ nav p {
     display: block;
 }
 
-/* About Section */
 .about {
     background-color: #1abc9c;
     color: white;
@@ -155,7 +153,6 @@ nav p {
     color: #1abc9c;
 }
 
-/* Contact Section */
 .contact {
     max-width: 650px;
     margin: 60px auto;
